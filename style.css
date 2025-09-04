@@ -1,0 +1,68 @@
+body {
+    background-color: black;
+    margin: 0;
+    min-height: 100vh;                 /* occupa tutta l’altezza */
+    display: flex;                     
+    flex-direction: column;            /* elementi dall’alto al basso */
+    justify-content: flex-start;       /* lascia spazio sopra */
+    align-items: center;               /* centra in orizzontale */
+}
+#bordo_esterno {
+    margin-top: 5%;
+    
+    border: 2px solid white;
+    border-radius: 5px;
+}
+
+/* Titolo */
+#titolo {
+    text-align: center;
+    color: aliceblue;
+    font-size: 5vw;                    /* responsive */
+    font-family: 'Courier New', Courier, monospace;
+    margin: 20px 0;
+}
+
+/* Barra di ricerca */
+#ricerca {
+    margin: 10px;
+    width: 40vw;
+    max-width: 400px;
+    font-size: 1.2rem;
+    font-family: 'Courier New', Courier, monospace;
+    border: solid rgb(208, 245, 42) 3px;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+/* Bottone */
+#bottone_ricerca {
+    margin: 10px;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 1rem;
+    background-color: aliceblue;
+    cursor: pointer;
+}
+
+/* Risultato */
+#risultato {
+    display: none;
+    color: white;
+    font-size: 1.2rem;
+    font-family: 'Courier New', Courier, monospace;
+    font-style: italic;
+    background-image: url('IMG/cielo.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    margin: 20px 0;
+    padding: 20px;
+    border: solid blue 2px;
+    width: 40vw;
+    max-width: 500px;
+    height: 15vw;
+    border-radius: 10px;
+    text-align: center;
+}
